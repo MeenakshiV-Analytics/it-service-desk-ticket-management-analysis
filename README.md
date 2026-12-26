@@ -33,3 +33,6 @@ To analyze IT service desk operations using SQL and derive meaningful insights i
 ## 🎥 Project Demonstration
 
 The uploaded demonstration video showcases the project workflow and database operations.
+## 🖼️ Project Preview
+
+![IT Service Desk MySQL Project](IT_Service_Desk_Screenshot.png)
