@@ -1,4 +1,3 @@
-# it-service-desk-ticket-management-analysis
 # IT Service Desk & Ticket Management Analysis | MySQL
 
 ## 📌 Project Overview
